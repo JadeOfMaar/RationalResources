@@ -1,12 +1,40 @@
 # Rational Resources
 
+## 3.9
+* Updated `RationalResources`:
+  * Changed density of Phosphorous resource.
+* Updated `RationalResourcesBlacksmith`:
+  * ConfigNode contents now unpack/import to parts from a root node RRBLSM{}.
+  * Added ability to service engines that eat Ablator.
+  * Added considerations for Chem Tech.
+* Updated `RationalResourcesCompanion`:
+  * Added Hydrazine B recipe and Chem Tech detection.
+  * Fixed Deuterium fraction in Water Splitter.
+  * Renamed Hydrazine RF to Hydrazine A.
+* Updated `RationalResourcesELUtilities`:
+  * Fixed input ratio for EL Metal under System Heat.
+* Updated `RationalResourcesKerbalism`:
+  * Added Hydrazine B recipe and Chem Tech detection.
+  * Fixed Deuterium fraction in Water Splitter.
+  * Renamed Hydrazine RF to Hydrazine A.
+* Updated `RationalResourcesSquad`:
+  * Added edge case detection for lquid fuel boosters with multimode engine (namely one from Tantares LV).
+  * Fixed fatal edge case with CRP detection and FusionPellets.
+* Updated `RationalResourcesNuclearFamily`:
+  * Fixed repeat injection of System Heat modules into parts.
+* Updated `RationalResourcesSSPXRTanks`:
+  * Fixed typo in SSPXr payload tank names. This was preventing RR selections from appearing in them.
+
+
 ## 3.8.5
 * Updated `RationalResources`:
   * Added Boron tank type.
 * Updated `RationalResourcesCompanion`:
   * Sorted Ore tank subtypes alphabetically.
-* Updated `RationalResourcesNuclearFamily`:
   * Updated Beryllium ratio in ExoticMinerals Splitter.
+* Updated `RationalResourcesNuclearFamily`:
+  * Fixed thermal nozzles not patching after patch timing update in earlier release.
+  * Set ThermalPower requirement to on by default in `01_Tweak_NuclearFamily.cfg`
 * Updated `RationalResourcesKerbalism`:
   * Updated Beryllium stats.
   * Updated Beryllium ratio in ExoticMinerals Splitter recipe.
